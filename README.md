@@ -41,7 +41,7 @@ Quiz App is a Java-based quiz application that allows users to test their knowle
 
 | Login Screen            | Rules Screen            | Quiz Screen            | Score Screen            |
 | ----------------------- | ----------------------- | ---------------------- | ----------------------- |
-| ![Login](public/S1.jpg) | ![Rules](public/S2.jpg) | ![Quiz](public/S3.jpg) | ![Score](public/S4.jpg) |
+| ![Login](src/public/S1.jpg) | ![Rules](src/public/S2.jpg) | ![Quiz](src/public/S3.jpg) | ![Score](src/public/S4.jpg) |
 
 ## File Structure
 
